@@ -1,0 +1,5 @@
+sex,treatment,patients,percent_died
+f,D-penicillamine,137,40.9
+f,Placebo,139,41.7
+m,D-penicillamine,21,71.4
+m,Placebo,15,73.3
